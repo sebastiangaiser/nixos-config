@@ -150,6 +150,7 @@
     usbutils
     wget
     which
+    whois
     wl-clipboard
     xclip
     xz
