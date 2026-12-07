@@ -2,6 +2,8 @@
 {
   # https://nix.catppuccin.com/search/
   catppuccin = {
+    enable = true;
+    autoEnable = false;
     atuin = {
       enable = true;
       flavor = "mocha";
