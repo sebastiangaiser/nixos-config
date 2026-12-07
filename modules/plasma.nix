@@ -63,20 +63,20 @@
               items = {
                 showAll = false;
                 shown = [
-                  "org.kde.plasma.volume"
+                  "org.kde.kscreen"
                   "org.kde.plasma.battery"
                   "org.kde.plasma.bluetooth"
+                  "org.kde.plasma.brightness"
                   "org.kde.plasma.networkmanagement"
-                  "org.kde.plasma.brighness"
-                  "org.kde.plasma.displays"
-                  "org.kde.plasma.removabledevices"
+                  "org.kde.plasma.volume"
                   "org.kde.plasma.weather"
                 ];
                 hidden = [
-                  "org.kde.plasma.notifications"
+                  "org.kde.merkuro.contact.applet"
                   "org.kde.plasma.clipboard"
                   "org.kde.plasma.devicenotifier"
                   "org.kde.plasma.mediacontroller"
+                  "org.kde.plasma.notifications"
                   "plasmashell_microphone"
                 ];
               };

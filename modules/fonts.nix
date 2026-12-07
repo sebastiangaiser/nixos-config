@@ -3,6 +3,7 @@
   fonts.fontconfig.enable = true;
   home.packages = [
     pkgs.noto-fonts
+    pkgs.jetbrains-mono
     pkgs.nerd-fonts._0xproto
     pkgs.nerd-fonts._3270
     pkgs.nerd-fonts.agave
