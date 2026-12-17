@@ -19,6 +19,7 @@
     ./modules/ghostty.nix
     ./modules/git.nix
     ./modules/gitrocket.nix
+    ./modules/herdr.nix
     ./modules/k9s.nix
     ./modules/kitty.nix
     ./modules/neovim.nix
@@ -75,6 +76,7 @@
     go-task
     gofumpt
     gojsontoyaml
+    goland
     unstable.golangci-lint
     gopls
     hcloud
@@ -87,7 +89,6 @@
     iperf3
     ipv6calc
     iw
-    jetbrains.goland
     jq
     k9s
     kdePackages.kate
